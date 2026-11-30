@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-title-ko="정가네 반찬 · 쇼어라인" data-title-en="Jung's Kitchen · Shoreline">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -42,7 +42,7 @@
     try {
       if (localStorage.getItem("jungs-kitchen-lang") === "en") {
         document.documentElement.lang = "en";
-        document.title = "Jung's Kitchen · Shoreline";
+        document.title = document.documentElement.getAttribute("data-title-en") || "Jung's Kitchen · Shoreline";
       }
     } catch (e) {}
   </script>
@@ -51,7 +51,7 @@
   <a class="skip" href="#main"><span class="ko">본문으로 건너뛰기</span><span class="en">Skip to content</span></a>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="#top">
+      <a class="brand" href="index.html">
         <img src="img/logo-mark.png" width="52" height="52" alt="">
         <span class="brand-name">
           <strong>정가네 반찬</strong>
@@ -59,11 +59,12 @@
         </span>
       </a>
       <nav class="nav" id="site-nav" aria-label="페이지">
-        <a href="#about"><span class="ko">소개</span><span class="en">About</span></a>
-        <a href="#menu"><span class="ko">메뉴</span><span class="en">Menu</span></a>
-        <a href="#kimbap"><span class="ko">김밥</span><span class="en">Kimbap</span></a>
-        <a href="#catering"><span class="ko">캐이터링</span><span class="en">Catering</span></a>
-        <a href="#visit"><span class="ko">방문</span><span class="en">Visit</span></a>
+        <a href="index.html" aria-current="page"><span class="ko">홈</span><span class="en">Home</span></a>
+        <a href="banchan.html"><span class="ko">반찬</span><span class="en">Banchan</span></a>
+        <a href="weekly.html"><span class="ko">일주일</span><span class="en">Weekly</span></a>
+        <a href="catering.html"><span class="ko">캐이터링</span><span class="en">Catering</span></a>
+        <a href="pickup.html"><span class="ko">만나는 곳</span><span class="en">Pickup</span></a>
+        <a href="index.html#visit"><span class="ko">방문</span><span class="en">Visit</span></a>
       </nav>
       <button type="button" class="lang" id="lang-toggle">
         <span class="ko">EN</span>
@@ -85,8 +86,8 @@
           <span class="en">Banchan, kimbap, and catering in Shoreline.</span>
         </p>
         <p class="sub">
-          <span class="ko">워싱턴주 쇼어라인. 진열된 반찬을 담고, 김밥은 주문해 만들며, 행사 음식도 준비합니다.</span>
-          <span class="en">Shoreline, Washington. Banchan from the case, kimbap made to order, and food for gatherings.</span>
+          <span class="ko">진열 반찬과 김치 종류, 매주 바뀌는 일주일 반찬, 김밥, 캐이터링. 북쪽 동네 두 곳은 정해진 장소에서 만납니다.</span>
+          <span class="en">Case banchan and kimchi, a weekly set that changes, kimbap, and catering. Two northern neighborhoods meet at a set place.</span>
         </p>
         <p class="hours-line">
           <span class="closed"><span class="ko">화요일 휴무</span><span class="en">Closed Tuesday</span></span>
@@ -100,54 +101,36 @@
       <div class="wrap">
         <h2><span class="ko">정가네 반찬</span><span class="en">Jung's Kitchen</span></h2>
         <p class="section-lead">
-          <span class="ko">쇼어라인 Aurora Ave의 한식 반찬 가게입니다. 가정식 반찬, 김밥, 캐이터링을 합니다.</span>
-          <span class="en">A Korean banchan shop on Aurora Ave in Shoreline. Home-style side dishes, kimbap, and catering.</span>
+          <span class="ko">쇼어라인 Aurora Ave의 한식 반찬 가게입니다. 진열 반찬, 일주일 반찬, 김밥, 캐이터링을 합니다.</span>
+          <span class="en">A Korean banchan shop on Aurora Ave in Shoreline. Case banchan, a weekly set, kimbap, and catering.</span>
         </p>
-        <ul class="points">
-          <li>
-            <span class="mark" aria-hidden="true"></span>
-            <h3><span class="ko">반찬 진열</span><span class="en">Banchan case</span></h3>
-            <p><span class="ko">가게에 진열된 가정식 반찬을 골라 담습니다.</span><span class="en">Choose home-style banchan from the case.</span></p>
-          </li>
-          <li>
-            <span class="mark mark-green" aria-hidden="true"></span>
-            <h3><span class="ko">김밥 주문</span><span class="en">Kimbap to order</span></h3>
-            <p><span class="ko">미리 많이 두지 않고, 신선하게 준비합니다.</span><span class="en">Made fresh, rather than stacked up in advance.</span></p>
-          </li>
-          <li>
-            <span class="mark mark-cream" aria-hidden="true"></span>
-            <h3><span class="ko">캐이터링</span><span class="en">Catering</span></h3>
-            <p><span class="ko">단체 주문과 행사 캐이터링을 받습니다.</span><span class="en">Group orders and catering for events.</span></p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="dishes" id="menu">
-      <div class="wrap">
-        <h2><span class="ko">메뉴</span><span class="en">Menu</span></h2>
-        <p class="section-lead">
-          <span class="ko">가정식 반찬이 중심입니다. 진열은 그날 준비한 반찬으로 바뀌고, 가격은 가게에서 확인합니다.</span>
-          <span class="en">Home-style banchan is the heart of the case. What is out depends on the day, and prices are at the shop.</span>
-        </p>
-        <div class="board">
-          <p class="board-kicker">Shoreline · Jung's Kitchen</p>
-          <p class="board-title"><span class="ko">진열 반찬</span><span class="en">From the case</span></p>
-          <ul class="menu-list">
-            <li><span class="ko">김치</span><span class="en">Kimchi</span></li>
-            <li><span class="ko">오이소박이</span><span class="en">Cucumber kimchi</span></li>
-            <li><span class="ko">동치미</span><span class="en">Dongchimi</span></li>
-            <li><span class="ko">가지볶음</span><span class="en">Eggplant stir-fry</span></li>
-            <li><span class="ko">매콤한 오징어볶음</span><span class="en">Spicy squid stir-fry</span></li>
-            <li><span class="ko">어묵볶음</span><span class="en">Fish cake stir-fry</span></li>
-            <li><span class="ko">전류</span><span class="en">Jeon</span></li>
-          </ul>
+        <div class="path-grid">
+          <a class="path-card" href="banchan.html">
+            <p class="eyebrow">Banchan</p>
+            <h3><span class="ko">반찬 종류</span><span class="en">Banchan</span></h3>
+            <p><span class="ko">김치 종류가 포함된 진열 반찬입니다. 사진은 하나씩 올라옵니다.</span><span class="en">The case includes kinds of kimchi. Photos will be added one at a time.</span></p>
+          </a>
+          <a class="path-card" href="weekly.html">
+            <p class="eyebrow">Weekly</p>
+            <h3><span class="ko">일주일 반찬</span><span class="en">Weekly banchan</span></h3>
+            <p><span class="ko">한 주 치 반찬입니다. 구성은 매주 바뀝니다.</span><span class="en">A set for the week. The mix changes every week.</span></p>
+          </a>
+          <a class="path-card" href="catering.html">
+            <p class="eyebrow">Catering</p>
+            <h3><span class="ko">캐이터링 메뉴</span><span class="en">Catering menu</span></h3>
+            <p><span class="ko">단체와 행사 메뉴는 반찬 진열과 따로입니다.</span><span class="en">The event menu is separate from the banchan case.</span></p>
+          </a>
+          <a class="path-card" href="pickup.html">
+            <p class="eyebrow">Pickup</p>
+            <h3><span class="ko">북쪽 만나는 곳</span><span class="en">Northern pickup</span></h3>
+            <p><span class="ko">북쪽 동네 두 곳은 정해진 장소에서 만나 반찬을 받습니다.</span><span class="en">Two northern neighborhoods meet at a set place to receive the banchan.</span></p>
+          </a>
         </div>
       </div>
     </section>
 
     <section class="callouts" id="kimbap">
-      <div class="wrap callout-grid">
+      <div class="wrap">
         <article class="card">
           <p class="eyebrow">Kimbap</p>
           <h3><span class="ko">김밥</span><span class="en">Kimbap</span></h3>
@@ -156,15 +139,6 @@
             <span class="en">Kimbap is prepared fresh, not made far ahead. Later in the afternoon the amount left can be small, so call or order before you come.</span>
           </p>
           <p class="card-action"><a href="tel:+12069069789">(206) 906-9789</a></p>
-        </article>
-        <article class="card" id="catering">
-          <p class="eyebrow">Catering</p>
-          <h3><span class="ko">캐이터링</span><span class="en">Catering</span></h3>
-          <p>
-            <span class="ko">단체 주문과 행사 캐이터링을 합니다. 일정과 인원은 전화로 문의해 주세요.</span>
-            <span class="en">Group orders and event catering. Call with the date and the number of people.</span>
-          </p>
-          <p class="card-action"><a href="tel:+12069069789"><span class="ko">전화로 문의</span><span class="en">Call the shop</span></a></p>
         </article>
       </div>
     </section>

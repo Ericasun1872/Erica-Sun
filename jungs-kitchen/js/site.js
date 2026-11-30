@@ -4,12 +4,18 @@
   var key = "jungs-kitchen-lang";
 
   function titleFor(lang) {
+    var ko = root.getAttribute("data-title-ko");
+    var en = root.getAttribute("data-title-en");
+    if (ko && en) return lang === "en" ? en : ko;
     return lang === "en"
       ? "Jung's Kitchen · Shoreline"
       : "정가네 반찬 · 쇼어라인";
   }
 
   function descriptionFor(lang) {
+    var ko = root.getAttribute("data-desc-ko");
+    var en = root.getAttribute("data-desc-en");
+    if (ko && en) return lang === "en" ? en : ko;
     return lang === "en"
       ? "Jung's Kitchen in Shoreline, Washington. Korean banchan, made-to-order kimbap, and catering. 15021 Aurora Ave N. Closed Tuesday, 10:00 AM–7:00 PM."
       : "워싱턴주 쇼어라인의 정가네 반찬. 한식 반찬 진열, 김밥 주문, 캐이터링. 15021 Aurora Ave N, Shoreline, WA 98133. 화요일 휴무, 오전 10시–오후 7시.";

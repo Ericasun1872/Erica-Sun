@@ -118,7 +118,13 @@ html[lang="en"] .ko { display: none; }
   font-size: 0.95rem;
 }
 
-.nav a:hover { color: var(--orange-deep); }
+.nav a:hover,
+.nav a[aria-current="page"] { color: var(--orange-deep); }
+
+.nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 
 .lang {
   border: 2px solid var(--ink);
@@ -240,7 +246,10 @@ h2 {
 .points li:nth-child(3) { box-shadow: 4px 4px 0 var(--black); }
 
 .points h3,
-.card h3 {
+.card h3,
+.path-card h3,
+.photo-card h3,
+.page-hero h1 {
   font-family: var(--display);
   font-weight: 400;
   font-size: 1.35rem;
@@ -408,6 +417,55 @@ address {
 
 .hours-card { box-shadow: 6px 6px 0 var(--orange); }
 
+.page-hero { padding: 28px 0 8px; }
+
+.page-hero h1 { margin: 0 0 8px; font-size: clamp(2rem, 4vw, 3rem); }
+
+.path-grid,
+.photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.photo-grid { grid-template-columns: repeat(3, 1fr); }
+
+.path-card {
+  display: block;
+  background: white;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 18px 16px 16px;
+  color: inherit;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.path-card p:last-child { margin: 0; color: var(--muted); }
+
+.photo-card {
+  background: white;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+}
+
+.photo-frame {
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(160deg, rgba(56, 152, 88, 0.16), rgba(240, 120, 32, 0.14)),
+    var(--cream);
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.photo-card h3 { margin: 12px 14px 14px; }
+
+.group + .group { margin-top: 8px; }
+
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 22px 0 36px;
@@ -447,9 +505,15 @@ button:focus-visible {
   .cards,
   .menu-list,
   .callout-grid,
-  .visit-grid { grid-template-columns: 1fr; }
+  .visit-grid,
+  .path-grid { grid-template-columns: 1fr; }
+  .photo-grid { grid-template-columns: 1fr 1fr; }
   .sticker { padding: 12px 10px 8px; border-width: 6px; border-radius: 22px; box-shadow: 6px 6px 0 var(--black); }
   .hero { padding-top: 22px; }
+}
+
+@media (min-width: 681px) and (max-width: 900px) {
+  .photo-grid { grid-template-columns: 1fr 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {

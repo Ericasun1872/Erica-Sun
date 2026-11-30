@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko" data-title-ko="북쪽 만나는 곳 · 정가네 반찬" data-title-en="Northern pickup · Jung's Kitchen" data-desc-ko="정가네 반찬은 북쪽 동네 두 곳의 정해진 장소에서 만나 반찬을 드립니다." data-desc-en="Jung's Kitchen meets customers at a set place in two northern neighborhoods.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>북쪽 만나는 곳 · 정가네 반찬</title>
+  <meta name="description" content="정가네 반찬은 북쪽 동네 두 곳의 정해진 장소에서 만나 반찬을 드립니다.">
+  <meta name="theme-color" content="#389858">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Jua&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    try {
+      if (localStorage.getItem("jungs-kitchen-lang") === "en") {
+        document.documentElement.lang = "en";
+        document.title = document.documentElement.getAttribute("data-title-en") || document.title;
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main"><span class="ko">본문으로 건너뛰기</span><span class="en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="img/logo-mark.png" width="52" height="52" alt="">
+        <span class="brand-name">
+          <strong>정가네 반찬</strong>
+          <small>Jung's Kitchen</small>
+        </span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="페이지">
+        <a href="index.html"><span class="ko">홈</span><span class="en">Home</span></a>
+        <a href="banchan.html"><span class="ko">반찬</span><span class="en">Banchan</span></a>
+        <a href="weekly.html"><span class="ko">일주일</span><span class="en">Weekly</span></a>
+        <a href="catering.html"><span class="ko">캐이터링</span><span class="en">Catering</span></a>
+        <a href="pickup.html" aria-current="page"><span class="ko">만나는 곳</span><span class="en">Pickup</span></a>
+        <a href="index.html#visit"><span class="ko">방문</span><span class="en">Visit</span></a>
+      </nav>
+      <button type="button" class="lang" id="lang-toggle">
+        <span class="ko">EN</span>
+        <span class="en">한</span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Pickup</p>
+        <h1><span class="ko">북쪽 만나는 곳</span><span class="en">Northern pickup</span></h1>
+        <p class="section-lead">
+          <span class="ko">북쪽 동네 두 곳은 집집이 아니라, 미리 정한 장소에서 만납니다. 그 자리에서 반찬을 드립니다. 동네 이름과 장소는 확인되는 대로 아래 두 칸에 적습니다.</span>
+          <span class="en">In two northern neighborhoods the handoff is at a set meeting place, not door to door. The banchan is given there. The neighborhood names and places will be written in the two cards once they are confirmed.</span>
+        </p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap visit-grid">
+        <article class="visit-card">
+          <h3><span class="ko">북쪽 지역 1</span><span class="en">Northern area 1</span></h3>
+          <p>
+            <span class="ko">만나는 장소와 시간을 곧 적습니다.</span>
+            <span class="en">The meeting place and time will be posted here.</span>
+          </p>
+        </article>
+        <article class="visit-card hours-card">
+          <h3><span class="ko">북쪽 지역 2</span><span class="en">Northern area 2</span></h3>
+          <p>
+            <span class="ko">만나는 장소와 시간을 곧 적습니다.</span>
+            <span class="en">The meeting place and time will be posted here.</span>
+          </p>
+        </article>
+      </div>
+      <div class="wrap">
+        <p class="actions">
+          <a class="primary" href="tel:+12069069789"><span class="ko">장소 문의</span><span class="en">Ask about the place</span></a>
+          <a href="index.html#visit"><span class="ko">쇼어라인 가게</span><span class="en">Shoreline shop</span></a>
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <img src="img/logo-mark.png" width="44" height="44" alt="">
+      <p>
+        정가네 반찬 · Jung's Kitchen<br>
+        15021 Aurora Ave N, Shoreline, WA 98133<br>
+        <a class="phone" href="tel:+12069069789">(206) 906-9789</a>
+        · <span class="ko">화요일 휴무</span><span class="en">Closed Tuesday</span>
+      </p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
