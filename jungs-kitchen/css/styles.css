@@ -317,11 +317,21 @@ section[id],
 
 .board-title {
   font-family: var(--display);
+  font-weight: 400;
   font-size: clamp(2rem, 4vw, 2.8rem);
   margin: 8px 0 10px;
   color: var(--chalk);
   line-height: 1.2;
 }
+
+.list-stack {
+  display: grid;
+  gap: 16px;
+}
+
+.list-stack .board { min-height: 0; }
+
+.list-stack .board-title { font-size: clamp(1.7rem, 3vw, 2.3rem); }
 
 .board-copy {
   margin: 0;
