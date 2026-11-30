@@ -106,7 +106,8 @@ html[lang="en"] .ko { display: none; }
 
 .nav {
   display: flex;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 12px 16px;
   align-items: center;
 }
 
@@ -167,7 +168,33 @@ html[lang="en"] .ko { display: none; }
   text-align: center;
   color: var(--muted);
   margin: 0 auto 8px;
-  max-width: 36em;
+  max-width: 40em;
+}
+
+.hours-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 14px 0 0;
+  font-weight: 500;
+}
+
+.hours-line a {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.closed {
+  display: inline-block;
+  background: var(--black);
+  color: var(--chalk);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 section { padding: 28px 0; }
@@ -247,14 +274,8 @@ h2 {
   box-shadow: 4px 4px 0 var(--ink);
 }
 
-.card h3 span {
-  display: block;
-  font-family: var(--font);
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--green-deep);
-  letter-spacing: 0.01em;
-}
+section[id],
+#catering { scroll-margin-top: 92px; }
 
 .eyebrow {
   margin: 0;
@@ -299,20 +320,93 @@ h2 {
   color: #e7f6ea;
 }
 
-.visit-card {
+.menu-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
   display: grid;
-  grid-template-columns: 140px 1fr;
-  gap: 8px 22px;
-  align-items: center;
-  padding: 22px 22px 22px 18px;
-  box-shadow: 6px 6px 0 var(--green);
+  grid-template-columns: 1fr 1fr;
+  gap: 0 28px;
 }
 
-.visit-card img { width: 140px; height: auto; }
+.menu-list li {
+  padding: 8px 0;
+  border-bottom: 1px dashed rgba(244, 240, 225, 0.4);
+  font-family: var(--display);
+  font-size: 1.35rem;
+  color: var(--chalk);
+}
 
-.visit-card h2 { margin-bottom: 6px; }
+.callouts { padding-top: 8px; }
 
-.visit-card p { margin: 0 0 8px; }
+.callout-grid,
+.visit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.card p.card-action { margin: 14px 0 0; }
+
+.card-action a,
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  background: white;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 0;
+}
+
+.actions a.primary {
+  background: var(--orange);
+}
+
+.visit-card {
+  align-items: start;
+  display: block;
+  padding: 22px;
+}
+
+.visit-card h3 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin: 0 0 8px;
+}
+
+.place-name { font-weight: 600; margin: 0 0 6px; }
+
+address {
+  font-style: normal;
+  margin: 0 0 8px;
+}
+
+.phone { white-space: nowrap; color: inherit; }
+
+.hours-big {
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin: 0 0 10px;
+}
+
+.hours-card .section-lead { margin: 12px 0 0; }
+
+.visit-card { box-shadow: 6px 6px 0 var(--green); }
+
+.hours-card { box-shadow: 6px 6px 0 var(--orange); }
 
 .site-footer {
   border-top: 1px solid var(--line);
@@ -336,6 +430,11 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
+@media (max-width: 980px) {
+  .bar { flex-wrap: wrap; padding: 10px 0; }
+  .nav { order: 3; width: 100%; }
+}
+
 @media (max-width: 860px) {
   .points { grid-template-columns: 1fr 1fr; }
 }
@@ -346,8 +445,9 @@ button:focus-visible {
   .lang { margin-left: auto; }
   .points,
   .cards,
-  .visit-card { grid-template-columns: 1fr; }
-  .visit-card { justify-items: center; text-align: center; }
+  .menu-list,
+  .callout-grid,
+  .visit-grid { grid-template-columns: 1fr; }
   .sticker { padding: 12px 10px 8px; border-width: 6px; border-radius: 22px; box-shadow: 6px 6px 0 var(--black); }
   .hero { padding-top: 22px; }
 }

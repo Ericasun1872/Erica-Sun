@@ -5,14 +5,22 @@
 
   function titleFor(lang) {
     return lang === "en"
-      ? "Jung's Kitchen · Korean Side Dishes"
-      : "정가네 반찬 · Jung's Kitchen";
+      ? "Jung's Kitchen · Shoreline"
+      : "정가네 반찬 · 쇼어라인";
+  }
+
+  function descriptionFor(lang) {
+    return lang === "en"
+      ? "Jung's Kitchen in Shoreline, Washington. Korean banchan, made-to-order kimbap, and catering. 15021 Aurora Ave N. Closed Tuesday, 10:00 AM–7:00 PM."
+      : "워싱턴주 쇼어라인의 정가네 반찬. 한식 반찬 진열, 김밥 주문, 캐이터링. 15021 Aurora Ave N, Shoreline, WA 98133. 화요일 휴무, 오전 10시–오후 7시.";
   }
 
   function apply(lang) {
     var next = lang === "en" ? "en" : "ko";
     root.lang = next;
     document.title = titleFor(next);
+    var desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute("content", descriptionFor(next));
     var nav = document.getElementById("site-nav");
     if (nav) nav.setAttribute("aria-label", next === "en" ? "Page" : "페이지");
     if (button) {
