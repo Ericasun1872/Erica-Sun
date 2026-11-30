@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>정가네 반찬 · Jung's Kitchen</title>
+  <meta name="description" content="정가네 반찬. Jung's Kitchen. Korean side dishes made for the rice table.">
+  <meta name="theme-color" content="#389858">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Jua&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    try {
+      if (localStorage.getItem("jungs-kitchen-lang") === "en") {
+        document.documentElement.lang = "en";
+        document.title = "Jung's Kitchen · Korean Side Dishes";
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main"><span class="ko">본문으로 건너뛰기</span><span class="en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">
+        <img src="img/logo-mark.png" width="52" height="52" alt="">
+        <span class="brand-name">
+          <strong>정가네 반찬</strong>
+          <small>Jung's Kitchen</small>
+        </span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="페이지">
+        <a href="#about"><span class="ko">소개</span><span class="en">About</span></a>
+        <a href="#dishes"><span class="ko">반찬</span><span class="en">Dishes</span></a>
+        <a href="#board"><span class="ko">이번 주</span><span class="en">This week</span></a>
+        <a href="#visit"><span class="ko">안내</span><span class="en">Visit</span></a>
+      </nav>
+      <button type="button" class="lang" id="lang-toggle">
+        <span class="ko">EN</span>
+        <span class="en">한</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="sticker">
+          <h1>
+            <img src="img/logo-wordmark.png" width="1600" height="365" alt="정가네 반찬. Jung's Kitchen. Korean Side Dishes.">
+          </h1>
+        </div>
+        <p class="lede">
+          <span class="ko">밥상에 올리는 집반찬을 주방에서 만듭니다.</span>
+          <span class="en">Home-style Korean side dishes, made in the kitchen.</span>
+        </p>
+        <p class="sub">
+          <span class="ko">그날 준비한 반찬이 달라집니다. 가격과 목록은 판매하는 자리에서 확인합니다.</span>
+          <span class="en">What is ready changes with the day. The list and prices are confirmed where the food is sold.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap">
+        <h2><span class="ko">정가네 주방</span><span class="en">The kitchen</span></h2>
+        <p class="section-lead">
+          <span class="ko">집 밥상에 내는 반찬입니다. 간은 밥과 어울리게 맞추고, 재료는 계절을 따라 바꿉니다.</span>
+          <span class="en">Side dishes for a home table. Seasoning is set for rice, and the ingredients follow the season.</span>
+        </p>
+        <ul class="points">
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3><span class="ko">주방에서 직접</span><span class="en">Cooked here</span></h3>
+            <p><span class="ko">주방에서 만든 반찬을 담습니다.</span><span class="en">Made in this kitchen, for the home table.</span></p>
+          </li>
+          <li>
+            <span class="mark mark-green" aria-hidden="true"></span>
+            <h3><span class="ko">밥과 어울리는 간</span><span class="en">Seasoned for rice</span></h3>
+            <p><span class="ko">밥과 같이 먹도록 간합니다.</span><span class="en">Seasoned to eat with a bowl of rice.</span></p>
+          </li>
+          <li>
+            <span class="mark mark-cream" aria-hidden="true"></span>
+            <h3><span class="ko">날에 따라</span><span class="en">Changes daily</span></h3>
+            <p><span class="ko">매일 같은 목록이 아닙니다. 그날 준비한 반찬을 냅니다.</span><span class="en">The board changes with the day. What was made that morning is what is offered.</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="dishes" id="dishes">
+      <div class="wrap">
+        <h2><span class="ko">반찬의 갈래</span><span class="en">Kinds of banchan</span></h2>
+        <p class="section-lead">
+          <span class="ko">한식 집반찬은 보통 이 안에서 만납니다. 그날의 목록은 아래 칠판에 올립니다.</span>
+          <span class="en">Home-style banchan usually falls into these groups. The day’s list goes on the board below.</span>
+        </p>
+        <div class="cards">
+          <article class="card">
+            <p class="eyebrow">01</p>
+            <h3>김치 <span>Kimchi</span></h3>
+            <p><span class="ko">익힌 김치와 겉절이처럼, 밥과 같이 먹는 김치입니다.</span><span class="en">Kimchi for the rice bowl, from ripe napa kimchi to fresh geotjeori.</span></p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">02</p>
+            <h3>나물 · 무침 <span>Namul</span></h3>
+            <p><span class="ko">제철 채소를 무친 밑반찬입니다.</span><span class="en">Seasoned greens and vegetables.</span></p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">03</p>
+            <h3>조림 · 볶음 <span>Braises &amp; stir-fries</span></h3>
+            <p><span class="ko">간장에 조린 반찬과 양념 볶음입니다.</span><span class="en">Soy-braised sides and seasoned stir-fries.</span></p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">04</p>
+            <h3>절임 · 장아찌 <span>Pickles</span></h3>
+            <p><span class="ko">아삭하게 절여 밥상에 두는 반찬입니다.</span><span class="en">Crisp pickles kept beside the rice.</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="board-section" id="board">
+      <div class="wrap">
+        <h2><span class="ko">이번 주 반찬</span><span class="en">This week</span></h2>
+        <div class="board">
+          <p class="board-kicker">Jung's Kitchen</p>
+          <p class="board-title"><span class="ko">아직 게시 전</span><span class="en">Not posted yet</span></p>
+          <p class="board-copy">
+            <span class="ko">이번 주 반찬 이름과 가격은 올라오지 않았습니다. 목록이 확정되면 이 칠판에 적습니다.</span>
+            <span class="en">This week’s names and prices are not up yet. They will be written on this board when the list is set.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="wrap visit-card">
+        <img src="img/logo-mark.png" width="140" height="140" alt="">
+        <div>
+          <h2><span class="ko">가게 안내</span><span class="en">The shop</span></h2>
+          <p>
+            <span class="ko">주소, 전화번호, 영업시간, 주문 방법은 확인되는 대로 이 자리에 적습니다.</span>
+            <span class="en">The address, phone number, hours, and how to order will be written here once they are confirmed.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <img src="img/logo-mark.png" width="44" height="44" alt="">
+      <p>정가네 반찬 · Jung's Kitchen<br>Korean Side Dishes</p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
