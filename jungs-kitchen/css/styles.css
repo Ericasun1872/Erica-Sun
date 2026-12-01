@@ -150,13 +150,24 @@ html[lang="en"] .ko { display: none; }
   margin: 0 auto;
 }
 
+.wordmark-en {
+  display: block;
+  margin: 4px 0 0;
+  text-align: center;
+  font-family: var(--font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--green-deep);
+}
+
 .lede {
   font-family: var(--display);
   font-size: clamp(1.7rem, 3vw, 2.35rem);
   line-height: 1.35;
   font-weight: 400;
   text-align: center;
-  margin: 28px auto 8px;
+  margin: 16px auto 8px;
   max-width: 18em;
 }
 
