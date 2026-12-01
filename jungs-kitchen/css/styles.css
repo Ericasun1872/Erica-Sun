@@ -150,24 +150,12 @@ html[lang="en"] .ko { display: none; }
   margin: 0 auto;
 }
 
-.wordmark-en {
-  display: block;
-  margin: 4px 0 0;
-  text-align: center;
-  font-family: var(--font);
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  color: var(--green-deep);
-}
-
 .lede-row {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 18px 26px;
-  margin: 18px auto 8px;
-  max-width: 780px;
+  margin: 14px auto 8px;
 }
 
 .lede-mark {
@@ -179,12 +167,12 @@ html[lang="en"] .ko { display: none; }
 
 .lede {
   font-family: var(--display);
-  font-size: clamp(1.55rem, 2.6vw, 2.15rem);
+  font-size: clamp(0.92rem, 2.15vw, 1.85rem);
   line-height: 1.35;
   font-weight: 400;
   text-align: left;
   margin: 0;
-  max-width: 11em;
+  white-space: nowrap;
 }
 
 .sub {
@@ -559,8 +547,8 @@ button:focus-visible {
   .path-grid { grid-template-columns: 1fr; }
   .photo-grid { grid-template-columns: 1fr 1fr; }
   .hero { padding-top: 22px; }
-  .lede-mark { width: 124px; height: 124px; }
-  .lede-row { gap: 12px 14px; margin-top: 12px; }
+  .lede-mark { width: 92px; height: 92px; }
+  .lede-row { gap: 10px 12px; margin-top: 10px; }
 }
 
 @media (min-width: 681px) and (max-width: 900px) {
