@@ -1,0 +1,53 @@
+(function () {
+  var root = document.documentElement;
+  var button = document.getElementById("lang-toggle");
+  var key = "jungs-kitchen-lang";
+
+  function titleFor(lang) {
+    var ko = root.getAttribute("data-title-ko");
+    var en = root.getAttribute("data-title-en");
+    if (ko && en) return lang === "en" ? en : ko;
+    return lang === "en"
+      ? "Jung's Kitchen · Shoreline"
+      : "정가네 반찬 · 쇼어라인";
+  }
+
+  function descriptionFor(lang) {
+    var ko = root.getAttribute("data-desc-ko");
+    var en = root.getAttribute("data-desc-en");
+    if (ko && en) return lang === "en" ? en : ko;
+    return lang === "en"
+      ? "Jung's Kitchen in Shoreline, Washington. Korean banchan, made-to-order kimbap, and catering. 15021 Aurora Ave N. Closed Tuesday, 10:00 AM–7:00 PM."
+      : "워싱턴주 쇼어라인의 정가네 반찬. 한식 반찬 진열, 김밥 주문, 캐이터링. 15021 Aurora Ave N, Shoreline, WA 98133. 화요일 휴무, 오전 10시–오후 7시.";
+  }
+
+  function apply(lang) {
+    var next = lang === "en" ? "en" : "ko";
+    root.lang = next;
+    document.title = titleFor(next);
+    var desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute("content", descriptionFor(next));
+    var nav = document.getElementById("site-nav");
+    if (nav) nav.setAttribute("aria-label", next === "en" ? "Page" : "페이지");
+    if (button) {
+      button.setAttribute("aria-pressed", next === "en" ? "true" : "false");
+      button.setAttribute("aria-label", next === "en" ? "한국어로 보기" : "View in English");
+    }
+  }
+
+  if (button) {
+    button.addEventListener("click", function () {
+      var next = root.lang === "en" ? "ko" : "en";
+      apply(next);
+      try {
+        localStorage.setItem(key, next);
+      } catch (e) {}
+    });
+  }
+
+  var requested = "";
+  try {
+    requested = new URLSearchParams(window.location.search).get("lang") || "";
+  } catch (e) {}
+  apply(requested === "en" || requested === "ko" ? requested : root.lang);
+})();

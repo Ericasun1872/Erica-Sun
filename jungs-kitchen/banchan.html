@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko" data-title-ko="반찬 종류 · 정가네 반찬" data-title-en="Banchan · Jung's Kitchen" data-desc-ko="정가네 반찬의 진열 반찬. 김치 종류와 가정식 반찬. 사진은 하나씩 올라옵니다." data-desc-en="Jung's Kitchen banchan. Kimchi and home-style sides. Photos will be added one at a time.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>반찬 종류 · 정가네 반찬</title>
+  <meta name="description" content="정가네 반찬의 진열 반찬. 김치 종류와 가정식 반찬. 사진은 하나씩 올라옵니다.">
+  <meta name="theme-color" content="#f3f1ec">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Jua&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    try {
+      if (localStorage.getItem("jungs-kitchen-lang") === "en") {
+        document.documentElement.lang = "en";
+        document.title = document.documentElement.getAttribute("data-title-en") || document.title;
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main"><span class="ko">본문으로 건너뛰기</span><span class="en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="img/logo-mark.png" width="52" height="52" alt="">
+        <img class="brand-word" src="img/logo-wordmark.png" width="1600" height="365" alt="정가네 반찬">
+      </a>
+      <nav class="nav" id="site-nav" aria-label="페이지">
+        <a href="index.html"><span class="ko">홈</span><span class="en">Home</span></a>
+        <a href="banchan.html" aria-current="page"><span class="ko">반찬</span><span class="en">Banchan</span></a>
+        <a href="catering.html"><span class="ko">캐이터링</span><span class="en">Catering</span></a>
+        <a href="index.html#visit"><span class="ko">방문</span><span class="en">Visit</span></a>
+      </nav>
+      <button type="button" class="lang" id="lang-toggle">
+        <span class="ko">EN</span>
+        <span class="en">한</span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Shoreline · Jung's Kitchen</p>
+        <h1><span class="ko">반찬 종류</span><span class="en">Banchan</span></h1>
+        <p class="section-lead">
+          <span class="ko">가게에 진열하는 가정식 반찬입니다. 종류가 많고, 김치도 여러 가지입니다. 올려 주신 사진은 아래에 넣었고, 나머지 사진과 이름은 나중에 더합니다. 가격은 가게에서 확인합니다.</span>
+          <span class="en">Home-style banchan from the case. There are many kinds, including kimchi. The photos sent so far are below. The rest of the photos and names will be added later. Prices are at the shop.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="group">
+      <div class="wrap">
+        <h2><span class="ko">김치</span><span class="en">Kimchi</span></h2>
+        <p class="section-lead">
+          <span class="ko">진열된 반찬 안에 김치 종류가 있습니다. 아래는 이름을 받은 김치입니다. 더 있으면 같은 칸으로 늘어납니다.</span>
+          <span class="en">The case includes kinds of kimchi. These are the ones named so far. More can be added in the same row.</span>
+        </p>
+        <div class="photo-grid">
+          <article class="photo-card">
+            <div class="photo-frame" aria-hidden="true"><span class="ko">사진 예정</span><span class="en">Photo to come</span></div>
+            <h3><span class="ko">김치</span><span class="en">Kimchi</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame" aria-hidden="true"><span class="ko">사진 예정</span><span class="en">Photo to come</span></div>
+            <h3><span class="ko">오이소박이</span><span class="en">Cucumber kimchi</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame" aria-hidden="true"><span class="ko">사진 예정</span><span class="en">Photo to come</span></div>
+            <h3><span class="ko">동치미</span><span class="en">Dongchimi</span></h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="group">
+      <div class="wrap">
+        <h2><span class="ko">다른 반찬</span><span class="en">More banchan</span></h2>
+        <p class="section-lead">
+          <span class="ko">이름을 받은 진열 반찬입니다. 반찬은 이보다 많습니다. 이름과 사진이 오는 대로 칸을 더합니다.</span>
+          <span class="en">These are the case items named so far. There are more. Each new name and photo gets its own frame.</span>
+        </p>
+        <div class="photo-grid">
+          <article class="photo-card">
+            <div class="photo-frame"><img src="img/banchan/jinmi.jpg" alt="진미채"></div>
+            <h3><span class="ko">진미채</span><span class="en">Seasoned dried squid</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame"><img src="img/banchan/potato.jpg" alt="감자조림"></div>
+            <h3><span class="ko">감자조림</span><span class="en">Braised potatoes</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame"><img src="img/banchan/egg.jpg" alt="계란말이"></div>
+            <h3><span class="ko">계란말이</span><span class="en">Rolled omelette</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame"><img src="img/banchan/kimbap.jpg" alt="김밥"></div>
+            <h3><span class="ko">김밥</span><span class="en">Kimbap</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame"><img src="img/banchan/jinmi-spicy.jpg" alt="매콤한 진미채"></div>
+            <h3><span class="ko">매콤한 진미채</span><span class="en">Spicy seasoned dried squid</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame"><img src="img/banchan/anchovy.jpg" alt="멸치볶음"></div>
+            <h3><span class="ko">멸치볶음</span><span class="en">Stir-fried anchovies</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame"><img src="img/banchan/pollock.jpg" alt="명태채 볶음"></div>
+            <h3><span class="ko">명태채 볶음</span><span class="en">Stir-fried shredded pollock</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame" aria-hidden="true"><span class="ko">사진 예정</span><span class="en">Photo to come</span></div>
+            <h3><span class="ko">가지볶음</span><span class="en">Eggplant stir-fry</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame" aria-hidden="true"><span class="ko">사진 예정</span><span class="en">Photo to come</span></div>
+            <h3><span class="ko">매콤한 오징어볶음</span><span class="en">Spicy squid stir-fry</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame" aria-hidden="true"><span class="ko">사진 예정</span><span class="en">Photo to come</span></div>
+            <h3><span class="ko">어묵볶음</span><span class="en">Fish cake stir-fry</span></h3>
+          </article>
+          <article class="photo-card">
+            <div class="photo-frame" aria-hidden="true"><span class="ko">사진 예정</span><span class="en">Photo to come</span></div>
+            <h3><span class="ko">전류</span><span class="en">Jeon</span></h3>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <img src="img/logo-mark.png" width="44" height="44" alt="">
+      <p>
+        정가네 반찬 · Jung's Kitchen<br>
+        15021 Aurora Ave N, Shoreline, WA 98133<br>
+        <a class="phone" href="tel:+12069069789">(206) 906-9789</a>
+        · <span class="ko">화요일 휴무</span><span class="en">Closed Tuesday</span>
+      </p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
