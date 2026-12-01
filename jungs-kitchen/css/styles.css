@@ -162,7 +162,9 @@ html[lang="en"] .ko { display: none; }
 .lede-mark {
   width: 168px;
   height: 168px;
-  flex: none;
+  min-width: 168px;
+  max-width: none;
+  flex: 0 0 168px;
   display: block;
 }
 
@@ -552,7 +554,12 @@ button:focus-visible {
   .path-grid { grid-template-columns: 1fr; }
   .photo-grid { grid-template-columns: 1fr 1fr; }
   .hero { padding-top: 22px; }
-  .lede-mark { width: 92px; height: 92px; }
+  .lede-mark {
+    width: 96px;
+    height: 96px;
+    min-width: 96px;
+    flex-basis: 96px;
+  }
   .lede-row { gap: 10px 12px; margin-top: 10px; }
 }
 
