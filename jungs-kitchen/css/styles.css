@@ -2,7 +2,7 @@
   --ink: #1c1916;
   --muted: #5e534b;
   --orange: #f07820;
-  --orange-deep: #c6530c;
+  --orange-deep: #9a3412;
   --green: #389858;
   --green-deep: #1d5c34;
   --black: #181818;
@@ -83,6 +83,7 @@ html[lang="en"] .ko { display: none; }
   color: inherit;
   text-decoration: none;
   margin-right: auto;
+  min-width: 0;
 }
 
 .brand-mark {
@@ -95,8 +96,8 @@ html[lang="en"] .ko { display: none; }
 .brand-word {
   height: 46px;
   width: auto;
-  max-width: none;
-  flex: none;
+  max-width: min(280px, 58vw);
+  flex: 0 1 auto;
   display: block;
 }
 
@@ -152,7 +153,7 @@ html[lang="en"] .ko { display: none; }
 
 .lede-row {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 18px 26px;
@@ -170,16 +171,18 @@ html[lang="en"] .ko { display: none; }
 
 .lede,
 .lede span {
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .lede {
   font-family: var(--display);
-  font-size: clamp(0.92rem, 2.15vw, 1.85rem);
+  font-size: clamp(1.05rem, 2.15vw, 1.85rem);
   line-height: 1.35;
   font-weight: 400;
   text-align: left;
   margin: 0;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .sub {
@@ -258,6 +261,7 @@ h2 {
 .points li:nth-child(3) { box-shadow: 4px 4px 0 var(--black); }
 
 .points h3,
+.card h2,
 .card h3,
 .path-card h3,
 .photo-card h3,
@@ -360,12 +364,65 @@ section[id],
   gap: 0 28px;
 }
 
-.menu-list li {
-  padding: 8px 0;
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 10px 0 8px;
   border-bottom: 1px dashed rgba(244, 240, 225, 0.4);
-  font-family: var(--display);
-  font-size: 1.35rem;
   color: var(--chalk);
+}
+
+.dish {
+  font-family: var(--display);
+  font-size: 1.28rem;
+  line-height: 1.3;
+}
+
+.item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  font-family: var(--font);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #d5eadb;
+}
+
+.menu-item .price,
+.photo-card .price {
+  font-weight: 600;
+}
+
+.board-sub {
+  margin: 18px 0 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: #d7eadc;
+}
+
+.shop-note {
+  background: white;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 14px 16px;
+  margin: 16px 0 0;
+  box-shadow: 4px 4px 0 var(--green);
+}
+
+.shop-note p {
+  margin: 0 0 6px;
+}
+
+.shop-note p:last-child { margin: 0; }
+
+.shop-note a {
+  color: inherit;
+  font-weight: 600;
 }
 
 .callouts { padding-top: 8px; }
@@ -495,6 +552,21 @@ address {
   display: block;
 }
 
+.photo-frame.is-empty img {
+  width: 42%;
+  height: auto;
+  max-height: 46%;
+  object-fit: contain;
+  opacity: 0.28;
+}
+
+.photo-card .item-meta {
+  margin: -6px 14px 14px;
+  color: var(--muted);
+}
+
+.photo-card .price { color: var(--ink); }
+
 .kimbap-photo {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -526,7 +598,7 @@ address {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid var(--orange);
+  outline: 3px solid var(--orange-deep);
   outline-offset: 3px;
 }
 
@@ -561,6 +633,26 @@ button:focus-visible {
     flex-basis: 96px;
   }
   .lede-row { gap: 10px 12px; margin-top: 10px; }
+  .board { padding: 22px 18px 24px; }
+}
+
+@media (max-width: 420px) {
+  .wrap { width: min(1040px, calc(100% - 24px)); }
+  .brand-word { height: 32px; max-width: min(200px, 52vw); }
+  .lede-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .lede { text-align: center; }
+  .menu-list { grid-template-columns: 1fr; }
+  .board { padding: 18px 14px 20px; box-shadow: 5px 5px 0 var(--black); }
+  .photo-grid { grid-template-columns: 1fr; }
+}
+
+@media (min-width: 760px) {
+  .lede-row { flex-wrap: nowrap; }
+  .lede,
+  .lede span { white-space: nowrap; }
 }
 
 @media (min-width: 681px) and (max-width: 900px) {
